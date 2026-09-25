@@ -13,3 +13,5 @@ data/db/face_db.npz
 esp_firmware/mqtt_config.py
 *.pyc
 .DS_Store
+config.bat
+node_modules
